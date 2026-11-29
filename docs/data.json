@@ -2,10 +2,10 @@
   "name": "Negar Arabzadeh",
   "affiliation": "UC Berkeley",
   "scholar_url": "https://scholar.google.com/citations?user=R_1o4RIAAAAJ&hl=en",
-  "total_citations": 2269,
+  "total_citations": 2271,
   "h_index": 27,
   "i10_index": 59,
-  "last_checked": "2026-11-28T11:30:10.037972+00:00",
+  "last_checked": "2026-11-29T11:42:07.063352+00:00",
   "articles": [
     {
       "title": "Benchmarking prompt sensitivity in large language models",
@@ -44,7 +44,7 @@
     },
     {
       "title": "Retrieving supporting evidence for generative question answering",
-      "citation_count": 91,
+      "citation_count": 90,
       "year": "2023",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:TQgYirikUcIC",
       "authors": "S Huo, N Arabzadeh, C Clarke"
@@ -107,7 +107,7 @@
     },
     {
       "title": "Retrieving supporting evidence for llms generated answers",
-      "citation_count": 42,
+      "citation_count": 43,
       "year": "2023",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:qUcmZB5y_30C",
       "authors": "S Huo, N Arabzadeh, CLA Clarke"
@@ -359,12 +359,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-09-01T08:28:24.714159+00:00",
-      "total_citations": 2011,
-      "h_index": 25,
-      "i10_index": 55
-    },
     {
       "date": "2026-09-02T07:46:23.320797+00:00",
       "total_citations": 2011,
@@ -898,10 +892,16 @@
       "total_citations": 2269,
       "h_index": 27,
       "i10_index": 59
+    },
+    {
+      "date": "2026-11-29T11:42:07.063352+00:00",
+      "total_citations": 2271,
+      "h_index": 27,
+      "i10_index": 59
     }
   ],
   "latest_diff": {
-    "gained": 10,
-    "articles_count": 8
+    "gained": 2,
+    "articles_count": 4
   }
 }

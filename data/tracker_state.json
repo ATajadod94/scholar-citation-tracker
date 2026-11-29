@@ -1,11 +1,11 @@
 {
-  "last_run_at": "2026-11-28T11:30:07.238241+00:00",
-  "last_success_at": "2026-11-28T11:30:07.238241+00:00",
-  "last_total_citations": 2269,
+  "last_run_at": "2026-11-29T11:42:05.559549+00:00",
+  "last_success_at": "2026-11-29T11:42:05.559549+00:00",
+  "last_total_citations": 2271,
   "consecutive_failures": 0,
-  "total_runs": 102,
-  "total_api_calls": 162,
-  "monthly_api_calls": 46,
+  "total_runs": 103,
+  "total_api_calls": 164,
+  "monthly_api_calls": 48,
   "month": "2026-11",
   "last_error": null
 }

@@ -2,8 +2,8 @@
   "scholar_id": "R_1o4RIAAAAJ",
   "name": "Negar Arabzadeh",
   "affiliation": "UC Berkeley",
-  "last_checked": "2026-11-28T11:30:10.037972+00:00",
-  "total_citations": 2269,
+  "last_checked": "2026-11-29T11:42:07.063352+00:00",
+  "total_citations": 2271,
   "h_index": 27,
   "i10_index": 59,
   "articles": [
@@ -44,7 +44,7 @@
     },
     {
       "title": "Retrieving supporting evidence for generative question answering",
-      "citation_count": 91,
+      "citation_count": 90,
       "year": "2023",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:TQgYirikUcIC",
       "authors": "S Huo, N Arabzadeh, C Clarke"
@@ -107,7 +107,7 @@
     },
     {
       "title": "Retrieving supporting evidence for llms generated answers",
-      "citation_count": 42,
+      "citation_count": 43,
       "year": "2023",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:qUcmZB5y_30C",
       "authors": "S Huo, N Arabzadeh, CLA Clarke"
@@ -624,6 +624,13 @@
       "authors": "N Arabzadeh, S Ebrahimi, A Daghighfarsoodeh, S Sadeghian, ..."
     },
     {
+      "title": "Can QPP Choose the Right Query Variant? Evaluating Query Variant Selection for RAG Pipelines",
+      "citation_count": 3,
+      "year": "2026",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:SP6oXDckpogC",
+      "authors": "N Arabzadeh, A Drozdov, M Bendersky, M Zaharia"
+    },
+    {
       "title": "Gender disentangled representation learning in neural rankers",
       "citation_count": 3,
       "year": "2025",
@@ -652,13 +659,6 @@
       "authors": "N Arabzadeh, W Ma, S Min, M Zaharia"
     },
     {
-      "title": "Can QPP Choose the Right Query Variant? Evaluating Query Variant Selection for RAG Pipelines",
-      "citation_count": 2,
-      "year": "2026",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:SP6oXDckpogC",
-      "authors": "N Arabzadeh, A Drozdov, M Bendersky, M Zaharia"
-    },
-    {
       "title": "Structure-Aware Pre-retrieval Performance Prediction on Query Affinity Graphs",
       "citation_count": 2,
       "year": "2026",
@@ -671,6 +671,13 @@
       "year": "2026",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:8AbLer7MMksC",
       "authors": "S Amirshahi, S Ebrahimi, HS Le, N Arabzadeh, E Bagheri"
+    },
+    {
+      "title": "What Happens When the Model Eats the Stack? Rethinking the Research Agenda for Data Agents to Withstand the Bitter Lesson",
+      "citation_count": 1,
+      "year": "2026",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:l7t_Zn2s7bgC",
+      "authors": "L Patel, S Jha, N Arabzadeh, C Guestrin, I Stoica, M Zaharia"
     },
     {
       "title": "Failing Forward: Understanding Query Failure in Retrieval, Judgment, and Generation",
@@ -699,13 +706,6 @@
       "year": "2025",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:f2IySw72cVMC",
       "authors": "MH Saliminabi, N Arabzadeh, SM Hosseini, D Androutsos, M Zihayat, ..."
-    },
-    {
-      "title": "Offline Evaluation of Set-Based Text-to-Image Generation",
-      "citation_count": 1,
-      "year": "2024",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:70eg2SAEIzsC",
-      "authors": "N Arabzadeh, F Diaz, J He"
     },
     {
       "title": "Gender fairness in information retrieval systems",
@@ -877,12 +877,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-04-23T03:21:43.246651+00:00",
-      "total_citations": 1592,
-      "h_index": 24,
-      "i10_index": 51
-    },
     {
       "date": "2026-04-23T08:03:21.104507+00:00",
       "total_citations": 1592,
@@ -3064,6 +3058,12 @@
     {
       "date": "2026-11-28T11:30:10.037972+00:00",
       "total_citations": 2269,
+      "h_index": 27,
+      "i10_index": 59
+    },
+    {
+      "date": "2026-11-29T11:42:07.063352+00:00",
+      "total_citations": 2271,
       "h_index": 27,
       "i10_index": 59
     }
