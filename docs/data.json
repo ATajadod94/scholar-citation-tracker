@@ -2,21 +2,21 @@
   "name": "Negar Arabzadeh",
   "affiliation": "UC Berkeley",
   "scholar_url": "https://scholar.google.com/citations?user=R_1o4RIAAAAJ&hl=en",
-  "total_citations": 2285,
+  "total_citations": 2289,
   "h_index": 27,
   "i10_index": 60,
-  "last_checked": "2026-12-05T11:40:12.575145+00:00",
+  "last_checked": "2026-12-06T11:36:48.471401+00:00",
   "articles": [
     {
       "title": "Benchmarking prompt sensitivity in large language models",
-      "citation_count": 157,
+      "citation_count": 158,
       "year": "2025",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:HoB7MX3m0LUC",
       "authors": "A Razavi, M Soltangheis, N Arabzadeh, S Salamat, M Zihayat, E Bagheri"
     },
     {
       "title": "Measuring agents in production",
-      "citation_count": 118,
+      "citation_count": 120,
       "year": "2025",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:b0M2c_1WBrUC",
       "authors": "MZ Pan, N Arabzadeh, R Cogo, Y Zhu, A Xiong, LA Agrawal, H Mao, ..."
@@ -58,7 +58,7 @@
     },
     {
       "title": "Ranked list truncation for large language model-based re-ranking",
-      "citation_count": 66,
+      "citation_count": 67,
       "year": "2024",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:O3NaXMp0MMsC",
       "authors": "C Meng, N Arabzadeh, A Askari, M Aliannejadi, M De Rijke"
@@ -120,13 +120,6 @@
       "authors": "N Arabzadeh, R Hamidi Rad, M Khodabakhsh, E Bagheri"
     },
     {
-      "title": "Exploring gender biases in information retrieval relevance judgement datasets",
-      "citation_count": 35,
-      "year": "2021",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:ufrVoPGSRksC",
-      "authors": "A Bigdeli, N Arabzadeh, M Zihayat, E Bagheri"
-    },
-    {
       "title": "Neural embedding-based metrics for pre-retrieval query performance prediction",
       "citation_count": 35,
       "year": "2020",
@@ -139,6 +132,13 @@
       "year": "2021",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:roLk4NBRz8UC",
       "authors": "N Arabzadeh, B Mitra, E Bagheri"
+    },
+    {
+      "title": "Exploring gender biases in information retrieval relevance judgement datasets",
+      "citation_count": 34,
+      "year": "2021",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:ufrVoPGSRksC",
+      "authors": "A Bigdeli, N Arabzadeh, M Zihayat, E Bagheri"
     },
     {
       "title": "Assessing and verifying task utility in LLM-powered applications",
@@ -359,12 +359,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-09-07T08:06:15.148420+00:00",
-      "total_citations": 2022,
-      "h_index": 25,
-      "i10_index": 56
-    },
     {
       "date": "2026-09-08T07:56:48.089816+00:00",
       "total_citations": 2022,
@@ -898,7 +892,16 @@
       "total_citations": 2285,
       "h_index": 27,
       "i10_index": 60
+    },
+    {
+      "date": "2026-12-06T11:36:48.471401+00:00",
+      "total_citations": 2289,
+      "h_index": 27,
+      "i10_index": 60
     }
   ],
-  "latest_diff": null
+  "latest_diff": {
+    "gained": 4,
+    "articles_count": 6
+  }
 }
