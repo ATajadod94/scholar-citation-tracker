@@ -2,10 +2,10 @@
   "name": "Negar Arabzadeh",
   "affiliation": "UC Berkeley",
   "scholar_url": "https://scholar.google.com/citations?user=R_1o4RIAAAAJ&hl=en",
-  "total_citations": 2289,
+  "total_citations": 2295,
   "h_index": 27,
   "i10_index": 60,
-  "last_checked": "2026-12-06T11:36:48.471401+00:00",
+  "last_checked": "2026-12-07T12:56:03.828710+00:00",
   "articles": [
     {
       "title": "Benchmarking prompt sensitivity in large language models",
@@ -16,7 +16,7 @@
     },
     {
       "title": "Measuring agents in production",
-      "citation_count": 120,
+      "citation_count": 122,
       "year": "2025",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:b0M2c_1WBrUC",
       "authors": "MZ Pan, N Arabzadeh, R Cogo, Y Zhu, A Xiong, LA Agrawal, H Mao, ..."
@@ -359,12 +359,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-09-08T07:56:48.089816+00:00",
-      "total_citations": 2022,
-      "h_index": 25,
-      "i10_index": 56
-    },
     {
       "date": "2026-09-09T07:59:18.587511+00:00",
       "total_citations": 2025,
@@ -898,10 +892,16 @@
       "total_citations": 2289,
       "h_index": 27,
       "i10_index": 60
+    },
+    {
+      "date": "2026-12-07T12:56:03.828710+00:00",
+      "total_citations": 2295,
+      "h_index": 27,
+      "i10_index": 60
     }
   ],
   "latest_diff": {
-    "gained": 4,
+    "gained": 6,
     "articles_count": 6
   }
 }

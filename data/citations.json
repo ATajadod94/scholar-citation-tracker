@@ -2,8 +2,8 @@
   "scholar_id": "R_1o4RIAAAAJ",
   "name": "Negar Arabzadeh",
   "affiliation": "UC Berkeley",
-  "last_checked": "2026-12-06T11:36:48.471401+00:00",
-  "total_citations": 2289,
+  "last_checked": "2026-12-07T12:56:03.828710+00:00",
+  "total_citations": 2295,
   "h_index": 27,
   "i10_index": 60,
   "articles": [
@@ -16,7 +16,7 @@
     },
     {
       "title": "Measuring agents in production",
-      "citation_count": 120,
+      "citation_count": 122,
       "year": "2025",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:b0M2c_1WBrUC",
       "authors": "MZ Pan, N Arabzadeh, R Cogo, Y Zhu, A Xiong, LA Agrawal, H Mao, ..."
@@ -631,6 +631,13 @@
       "authors": "N Arabzadeh, S Ebrahimi, A Daghighfarsoodeh, S Sadeghian, ..."
     },
     {
+      "title": "Natural Language Query to Configuration for Retrieval Agents",
+      "citation_count": 3,
+      "year": "2026",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:u9iWguZQMMsC",
+      "authors": "MZ Pan, N Arabzadeh, M Jacob, F Kazhamiaka, E Choukse, M Zaharia"
+    },
+    {
       "title": "Gender disentangled representation learning in neural rankers",
       "citation_count": 3,
       "year": "2025",
@@ -645,13 +652,6 @@
       "authors": "S Seyedsalehi, A Bigdeli, N Arabzadeh, B AlMousawi, Z Marshall, ..."
     },
     {
-      "title": "Natural Language Query to Configuration for Retrieval Agents",
-      "citation_count": 2,
-      "year": "2026",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:u9iWguZQMMsC",
-      "authors": "MZ Pan, N Arabzadeh, M Jacob, F Kazhamiaka, E Choukse, M Zaharia"
-    },
-    {
       "title": "RAG over Thinking Traces Can Improve Reasoning Tasks",
       "citation_count": 2,
       "year": "2026",
@@ -664,6 +664,27 @@
       "year": "2026",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:KxtntwgDAa4C",
       "authors": "A Saleminezhad, N Arabzadeh, SM Hosseini, S Beheshti, E Bagheri"
+    },
+    {
+      "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
+      "citation_count": 1,
+      "year": "2026",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:mvPsJ3kp5DgC",
+      "authors": "MZ Pan, S Yang, N Arabzadeh, WL Chiang, I Stoica, M Zaharia"
+    },
+    {
+      "title": "FLINT: Fixed-budget Late Interaction",
+      "citation_count": 1,
+      "year": "2026",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:eJXPG6dFmWUC",
+      "authors": "H Handa, N Arabzadeh, M Zaharia"
+    },
+    {
+      "title": "Seek: Self-Evaluative Exploration for Knowledge Retrieval",
+      "citation_count": 1,
+      "year": "2026",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:5Ul4iDaHHb8C",
+      "authors": "A Bigdeli, RH Rad, N Arabzadeh, S Ebrahimi, HS Le, CLA Clarke, ..."
     },
     {
       "title": "Judging a Review by its Cover: A Reliability Analysis of LLM-based Peer Review Evaluation Metrics",
@@ -687,25 +708,18 @@
       "authors": "L Patel, S Jha, N Arabzadeh, C Guestrin, I Stoica, M Zaharia"
     },
     {
-      "title": "Failing Forward: Understanding Query Failure in Retrieval, Judgment, and Generation",
-      "citation_count": 1,
-      "year": "2026",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:738O_yMBCRsC",
-      "authors": "SM Hosseini, N Arabzadeh, MH Saliminabi, D Androutsos, M Zihayat, ..."
+      "title": "Early stage sparse retrieval with entity linking",
+      "citation_count": 17,
+      "year": "2022",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=R_1o4RIAAAAJ:_kc_bZDykSQC",
+      "authors": "D Shehata, N Arabzadeh, CLA Clarke"
     },
     {
-      "title": "Characterizing Agents in Production",
-      "citation_count": 1,
-      "year": "2026",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:WbkHhVStYXYC",
-      "authors": "M Pan, N Arabzadeh, R Cogo, Y Zhu, A Xiong, LA Agrawal, H Mao, ..."
-    },
-    {
-      "title": "Learning Context-aware Term Importance for Query Performance Prediction",
-      "citation_count": 1,
-      "year": "2026",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:abG-DnoFyZgC",
-      "authors": "A Saleminezhad, N Arabzadeh, S Beheshti, E Bagheri"
+      "title": "Unsupervised question clarity prediction through retrieved item coherency",
+      "citation_count": 33,
+      "year": "2022",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=R_1o4RIAAAAJ:YOwf2qJgpHMC",
+      "authors": "N Arabzadeh, M Seifikar, CLA Clarke"
     },
     {
       "title": "Addressing gender-related performance disparities in neural rankers",
@@ -884,12 +898,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-04-24T19:01:08.539266+00:00",
-      "total_citations": 1599,
-      "h_index": 24,
-      "i10_index": 51
-    },
     {
       "date": "2026-04-25T02:52:38.227854+00:00",
       "total_citations": 1628,
@@ -3071,6 +3079,12 @@
     {
       "date": "2026-12-06T11:36:48.471401+00:00",
       "total_citations": 2289,
+      "h_index": 27,
+      "i10_index": 60
+    },
+    {
+      "date": "2026-12-07T12:56:03.828710+00:00",
+      "total_citations": 2295,
       "h_index": 27,
       "i10_index": 60
     }
