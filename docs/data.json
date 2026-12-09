@@ -5,7 +5,7 @@
   "total_citations": 2298,
   "h_index": 27,
   "i10_index": 60,
-  "last_checked": "2026-12-08T14:05:13.413094+00:00",
+  "last_checked": "2026-12-09T16:12:28.366724+00:00",
   "articles": [
     {
       "title": "Benchmarking prompt sensitivity in large language models",
@@ -359,12 +359,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-09-10T07:59:06.892408+00:00",
-      "total_citations": 2025,
-      "h_index": 25,
-      "i10_index": 56
-    },
     {
       "date": "2026-09-11T07:55:06.962134+00:00",
       "total_citations": 2025,
@@ -898,10 +892,13 @@
       "total_citations": 2298,
       "h_index": 27,
       "i10_index": 60
+    },
+    {
+      "date": "2026-12-09T16:12:28.366724+00:00",
+      "total_citations": 2298,
+      "h_index": 27,
+      "i10_index": 60
     }
   ],
-  "latest_diff": {
-    "gained": 3,
-    "articles_count": 3
-  }
+  "latest_diff": null
 }
