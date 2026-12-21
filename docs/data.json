@@ -2,10 +2,10 @@
   "name": "Negar Arabzadeh",
   "affiliation": "UC Berkeley",
   "scholar_url": "https://scholar.google.com/citations?user=R_1o4RIAAAAJ&hl=en",
-  "total_citations": 2324,
+  "total_citations": 2333,
   "h_index": 27,
   "i10_index": 60,
-  "last_checked": "2026-12-20T09:08:48.366509+00:00",
+  "last_checked": "2026-12-21T10:16:47.352786+00:00",
   "articles": [
     {
       "title": "Benchmarking prompt sensitivity in large language models",
@@ -16,7 +16,7 @@
     },
     {
       "title": "Measuring agents in production",
-      "citation_count": 131,
+      "citation_count": 134,
       "year": "2025",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:b0M2c_1WBrUC",
       "authors": "MZ Pan, N Arabzadeh, R Cogo, Y Zhu, A Xiong, LA Agrawal, H Mao, ..."
@@ -51,7 +51,7 @@
     },
     {
       "title": "Shallow pooling for sparse labels",
-      "citation_count": 87,
+      "citation_count": 88,
       "year": "2022",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:LkGwnXOMwfcC",
       "authors": "N Arabzadeh, A Vtyurina, X Yan, CLA Clarke"
@@ -107,14 +107,14 @@
     },
     {
       "title": "Retrieving supporting evidence for llms generated answers",
-      "citation_count": 43,
+      "citation_count": 44,
       "year": "2023",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:qUcmZB5y_30C",
       "authors": "S Huo, N Arabzadeh, CLA Clarke"
     },
     {
       "title": "Noisy perturbations for estimating query difficulty in dense retrievers",
-      "citation_count": 39,
+      "citation_count": 40,
       "year": "2023",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:e5wmG9Sq2KIC",
       "authors": "N Arabzadeh, R Hamidi Rad, M Khodabakhsh, E Bagheri"
@@ -205,7 +205,7 @@
     },
     {
       "title": "Iglu 2022: Interactive grounded language understanding in a collaborative environment at neurips 2022",
-      "citation_count": 25,
+      "citation_count": 26,
       "year": "2022",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:kNdYIx-mwKoC",
       "authors": "J Kiseleva, A Skrynnik, A Zholus, S Mohanty, N Arabzadeh, MA Côté, ..."
@@ -239,18 +239,18 @@
       "authors": "S Ebrahimi, M Khodabakhsh, N Arabzadeh, E Bagheri"
     },
     {
+      "title": "Transforming human-centered ai collaboration: Redefining embodied agents capabilities through interactive grounded language instructions",
+      "citation_count": 21,
+      "year": "2023",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:L8Ckcad2t8MC",
+      "authors": "S Mohanty, N Arabzadeh, J Kiseleva, A Zholus, M Teruel, A Awadallah, ..."
+    },
+    {
       "title": "Report on the search futures workshop at ECIR 2024",
       "citation_count": 20,
       "year": "2024",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:J_g5lzvAfSwC",
       "authors": "L Azzopardi, CLA Clarke, P Kantor, B Mitra, JR Trippas, Z Ren, ..."
-    },
-    {
-      "title": "Transforming human-centered ai collaboration: Redefining embodied agents capabilities through interactive grounded language instructions",
-      "citation_count": 20,
-      "year": "2023",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:L8Ckcad2t8MC",
-      "authors": "S Mohanty, N Arabzadeh, J Kiseleva, A Zholus, M Teruel, A Awadallah, ..."
     },
     {
       "title": "Query performance prediction: techniques and applications in modern information retrieval",
@@ -359,12 +359,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-09-22T08:23:09.517598+00:00",
-      "total_citations": 2072,
-      "h_index": 25,
-      "i10_index": 57
-    },
     {
       "date": "2026-09-23T08:25:09.014337+00:00",
       "total_citations": 2072,
@@ -898,7 +892,16 @@
       "total_citations": 2324,
       "h_index": 27,
       "i10_index": 60
+    },
+    {
+      "date": "2026-12-21T10:16:47.352786+00:00",
+      "total_citations": 2333,
+      "h_index": 27,
+      "i10_index": 60
     }
   ],
-  "latest_diff": null
+  "latest_diff": {
+    "gained": 9,
+    "articles_count": 10
+  }
 }
