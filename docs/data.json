@@ -2,10 +2,10 @@
   "name": "Negar Arabzadeh",
   "affiliation": "UC Berkeley",
   "scholar_url": "https://scholar.google.com/citations?user=R_1o4RIAAAAJ&hl=en",
-  "total_citations": 2342,
+  "total_citations": 2348,
   "h_index": 27,
   "i10_index": 60,
-  "last_checked": "2026-12-24T09:58:54.082541+00:00",
+  "last_checked": "2026-12-25T10:03:10.065975+00:00",
   "articles": [
     {
       "title": "Benchmarking prompt sensitivity in large language models",
@@ -16,7 +16,7 @@
     },
     {
       "title": "Measuring agents in production",
-      "citation_count": 136,
+      "citation_count": 137,
       "year": "2025",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:b0M2c_1WBrUC",
       "authors": "MZ Pan, N Arabzadeh, R Cogo, Y Zhu, A Xiong, LA Agrawal, H Mao, ..."
@@ -79,9 +79,16 @@
     },
     {
       "title": "Benchmarking LLM-based relevance judgment methods",
-      "citation_count": 58,
+      "citation_count": 59,
       "year": "2025",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:zA6iFVUQeVQC",
+      "authors": "N Arabzadeh, CLA Clarke"
+    },
+    {
+      "title": "A human-ai comparative analysis of prompt sensitivity in llm-based relevance judgment",
+      "citation_count": 55,
+      "year": "2025",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:u_35RYKgDlwC",
       "authors": "N Arabzadeh, CLA Clarke"
     },
     {
@@ -90,13 +97,6 @@
       "year": "2020",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:UeHWp8X0CEIC",
       "authors": "N Arabzadeh, F Zarrinkalam, J Jovanovic, F Al-Obeidat, E Bagheri"
-    },
-    {
-      "title": "A human-ai comparative analysis of prompt sensitivity in llm-based relevance judgment",
-      "citation_count": 54,
-      "year": "2025",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:u_35RYKgDlwC",
-      "authors": "N Arabzadeh, CLA Clarke"
     },
     {
       "title": "Deepscholar-bench: A live benchmark and automated evaluation for generative research synthesis",
@@ -344,27 +344,21 @@
       "authors": "A Bigdeli, R Hamidi Rad, M Incesu, N Arabzadeh, C Clarke, E Bagheri"
     },
     {
+      "title": "Rottenreviews: Benchmarking review quality with human and llm-based judgments",
+      "citation_count": 13,
+      "year": "2025",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:a0OBvERweLwC",
+      "authors": "S Ebrahimi, S Sadeghian, A Ghorbanpour, N Arabzadeh, S Salamat, M Li, ..."
+    },
+    {
       "title": "BertPE: a BERT-based pre-retrieval estimator for query performance prediction",
       "citation_count": 13,
       "year": "2024",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:hMod-77fHWUC",
       "authors": "M Khodabakhsh, F Zarrinkalam, N Arabzadeh"
-    },
-    {
-      "title": "De-biasing relevance judgements for fair ranking",
-      "citation_count": 13,
-      "year": "2023",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:dhFuZR0502QC",
-      "authors": "A Bigdeli, N Arabzadeh, S Seyedsalehi, B Mitra, M Zihayat, E Bagheri"
     }
   ],
   "history": [
-    {
-      "date": "2026-09-26T08:27:16.294518+00:00",
-      "total_citations": 2075,
-      "h_index": 25,
-      "i10_index": 57
-    },
     {
       "date": "2026-09-27T09:05:16.149111+00:00",
       "total_citations": 2083,
@@ -898,10 +892,16 @@
       "total_citations": 2342,
       "h_index": 27,
       "i10_index": 60
+    },
+    {
+      "date": "2026-12-25T10:03:10.065975+00:00",
+      "total_citations": 2348,
+      "h_index": 27,
+      "i10_index": 60
     }
   ],
   "latest_diff": {
-    "gained": 2,
-    "articles_count": 6
+    "gained": 6,
+    "articles_count": 7
   }
 }

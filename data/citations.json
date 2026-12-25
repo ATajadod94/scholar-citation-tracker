@@ -2,8 +2,8 @@
   "scholar_id": "R_1o4RIAAAAJ",
   "name": "Negar Arabzadeh",
   "affiliation": "UC Berkeley",
-  "last_checked": "2026-12-24T09:58:54.082541+00:00",
-  "total_citations": 2342,
+  "last_checked": "2026-12-25T10:03:10.065975+00:00",
+  "total_citations": 2348,
   "h_index": 27,
   "i10_index": 60,
   "articles": [
@@ -16,7 +16,7 @@
     },
     {
       "title": "Measuring agents in production",
-      "citation_count": 136,
+      "citation_count": 137,
       "year": "2025",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:b0M2c_1WBrUC",
       "authors": "MZ Pan, N Arabzadeh, R Cogo, Y Zhu, A Xiong, LA Agrawal, H Mao, ..."
@@ -79,9 +79,16 @@
     },
     {
       "title": "Benchmarking LLM-based relevance judgment methods",
-      "citation_count": 58,
+      "citation_count": 59,
       "year": "2025",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:zA6iFVUQeVQC",
+      "authors": "N Arabzadeh, CLA Clarke"
+    },
+    {
+      "title": "A human-ai comparative analysis of prompt sensitivity in llm-based relevance judgment",
+      "citation_count": 55,
+      "year": "2025",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:u_35RYKgDlwC",
       "authors": "N Arabzadeh, CLA Clarke"
     },
     {
@@ -90,13 +97,6 @@
       "year": "2020",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:UeHWp8X0CEIC",
       "authors": "N Arabzadeh, F Zarrinkalam, J Jovanovic, F Al-Obeidat, E Bagheri"
-    },
-    {
-      "title": "A human-ai comparative analysis of prompt sensitivity in llm-based relevance judgment",
-      "citation_count": 54,
-      "year": "2025",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:u_35RYKgDlwC",
-      "authors": "N Arabzadeh, CLA Clarke"
     },
     {
       "title": "Deepscholar-bench: A live benchmark and automated evaluation for generative research synthesis",
@@ -344,6 +344,13 @@
       "authors": "A Bigdeli, R Hamidi Rad, M Incesu, N Arabzadeh, C Clarke, E Bagheri"
     },
     {
+      "title": "Rottenreviews: Benchmarking review quality with human and llm-based judgments",
+      "citation_count": 13,
+      "year": "2025",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:a0OBvERweLwC",
+      "authors": "S Ebrahimi, S Sadeghian, A Ghorbanpour, N Arabzadeh, S Salamat, M Li, ..."
+    },
+    {
       "title": "BertPE: a BERT-based pre-retrieval estimator for query performance prediction",
       "citation_count": 13,
       "year": "2024",
@@ -356,13 +363,6 @@
       "year": "2023",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:dhFuZR0502QC",
       "authors": "A Bigdeli, N Arabzadeh, S Seyedsalehi, B Mitra, M Zihayat, E Bagheri"
-    },
-    {
-      "title": "Rottenreviews: Benchmarking review quality with human and llm-based judgments",
-      "citation_count": 12,
-      "year": "2025",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:a0OBvERweLwC",
-      "authors": "S Ebrahimi, S Sadeghian, A Ghorbanpour, N Arabzadeh, S Salamat, M Li, ..."
     },
     {
       "title": "Reviewerly: modeling the reviewer assignment task as an information retrieval problem",
@@ -568,11 +568,25 @@
       "authors": "S Salamat, N Arabzadeh, F Zarrinkalam, M Zihayat, E Bagheri"
     },
     {
+      "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
+      "citation_count": 4,
+      "year": "2026",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:mvPsJ3kp5DgC",
+      "authors": "MZ Pan, S Yang, N Arabzadeh, WL Chiang, I Stoica, M Zaharia"
+    },
+    {
       "title": "PeeriScope: A Multi-Faceted Framework for Evaluating Peer Review Quality",
       "citation_count": 4,
       "year": "2026",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:1sJd4Hv_s6UC",
       "authors": "S Ebrahimi, S Sadeghian, A Ghorbanpour, N Arabzadeh, S Salamat, ..."
+    },
+    {
+      "title": "Natural Language Query to Configuration for Retrieval Agents",
+      "citation_count": 4,
+      "year": "2026",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:u9iWguZQMMsC",
+      "authors": "MZ Pan, N Arabzadeh, M Jacob, F Kazhamiaka, E Choukse, M Zaharia"
     },
     {
       "title": "Can QPP Choose the Right Query Variant? Evaluating Query Variant Selection for RAG Pipelines",
@@ -631,13 +645,6 @@
       "authors": "M Tamannaee, N Arabzadeh, E Bagheri"
     },
     {
-      "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
-      "citation_count": 3,
-      "year": "2026",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:mvPsJ3kp5DgC",
-      "authors": "MZ Pan, S Yang, N Arabzadeh, WL Chiang, I Stoica, M Zaharia"
-    },
-    {
       "title": "From doxa to logos in scientific peer review",
       "citation_count": 3,
       "year": "2026",
@@ -650,13 +657,6 @@
       "year": "2026",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:WbkHhVStYXYC",
       "authors": "M Pan, N Arabzadeh, R Cogo, Y Zhu, A Xiong, LA Agrawal, H Mao, ..."
-    },
-    {
-      "title": "Natural Language Query to Configuration for Retrieval Agents",
-      "citation_count": 3,
-      "year": "2026",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:u9iWguZQMMsC",
-      "authors": "MZ Pan, N Arabzadeh, M Jacob, F Kazhamiaka, E Choukse, M Zaharia"
     },
     {
       "title": "Gender disentangled representation learning in neural rankers",
@@ -898,12 +898,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-04-29T08:25:57.945815+00:00",
-      "total_citations": 1637,
-      "h_index": 24,
-      "i10_index": 51
-    },
     {
       "date": "2026-04-29T14:10:40.889223+00:00",
       "total_citations": 1637,
@@ -3085,6 +3079,12 @@
     {
       "date": "2026-12-24T09:58:54.082541+00:00",
       "total_citations": 2342,
+      "h_index": 27,
+      "i10_index": 60
+    },
+    {
+      "date": "2026-12-25T10:03:10.065975+00:00",
+      "total_citations": 2348,
       "h_index": 27,
       "i10_index": 60
     }
