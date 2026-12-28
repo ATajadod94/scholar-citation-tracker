@@ -2,8 +2,8 @@
   "scholar_id": "R_1o4RIAAAAJ",
   "name": "Negar Arabzadeh",
   "affiliation": "UC Berkeley",
-  "last_checked": "2026-12-27T09:57:54.695218+00:00",
-  "total_citations": 2358,
+  "last_checked": "2026-12-28T11:01:23.272595+00:00",
+  "total_citations": 2361,
   "h_index": 27,
   "i10_index": 60,
   "articles": [
@@ -16,7 +16,7 @@
     },
     {
       "title": "Measuring agents in production",
-      "citation_count": 138,
+      "citation_count": 139,
       "year": "2025",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:b0M2c_1WBrUC",
       "authors": "MZ Pan, N Arabzadeh, R Cogo, Y Zhu, A Xiong, LA Agrawal, H Mao, ..."
@@ -30,7 +30,7 @@
     },
     {
       "title": "Predicting efficiency/effectiveness trade-offs for dense vs. sparse retrieval strategy selection",
-      "citation_count": 98,
+      "citation_count": 99,
       "year": "2021",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:Se3iqnhoufwC",
       "authors": "N Arabzadeh, X Yan, CLA Clarke"
@@ -205,7 +205,7 @@
     },
     {
       "title": "Iglu 2022: Interactive grounded language understanding in a collaborative environment at neurips 2022",
-      "citation_count": 26,
+      "citation_count": 25,
       "year": "2022",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:kNdYIx-mwKoC",
       "authors": "J Kiseleva, A Skrynnik, A Zholus, S Mohanty, N Arabzadeh, MA Côté, ..."
@@ -239,18 +239,18 @@
       "authors": "S Ebrahimi, M Khodabakhsh, N Arabzadeh, E Bagheri"
     },
     {
-      "title": "Transforming human-centered ai collaboration: Redefining embodied agents capabilities through interactive grounded language instructions",
-      "citation_count": 21,
-      "year": "2023",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:L8Ckcad2t8MC",
-      "authors": "S Mohanty, N Arabzadeh, J Kiseleva, A Zholus, M Teruel, A Awadallah, ..."
-    },
-    {
       "title": "Report on the search futures workshop at ECIR 2024",
       "citation_count": 20,
       "year": "2024",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:J_g5lzvAfSwC",
       "authors": "L Azzopardi, CLA Clarke, P Kantor, B Mitra, JR Trippas, Z Ren, ..."
+    },
+    {
+      "title": "Transforming human-centered ai collaboration: Redefining embodied agents capabilities through interactive grounded language instructions",
+      "citation_count": 20,
+      "year": "2023",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:L8Ckcad2t8MC",
+      "authors": "S Mohanty, N Arabzadeh, J Kiseleva, A Zholus, M Teruel, A Awadallah, ..."
     },
     {
       "title": "Query performance prediction: techniques and applications in modern information retrieval",
@@ -575,6 +575,13 @@
       "authors": "MZ Pan, S Yang, N Arabzadeh, WL Chiang, I Stoica, M Zaharia"
     },
     {
+      "title": "What Happens When the Model Eats the Stack? Rethinking the Research Agenda for Data Agents to Withstand the Bitter Lesson",
+      "citation_count": 4,
+      "year": "2026",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:l7t_Zn2s7bgC",
+      "authors": "L Patel, S Jha, N Arabzadeh, C Guestrin, I Stoica, M Zaharia"
+    },
+    {
       "title": "PeeriScope: A Multi-Faceted Framework for Evaluating Peer Review Quality",
       "citation_count": 4,
       "year": "2026",
@@ -673,13 +680,6 @@
       "authors": "A Bigdeli, RH Rad, N Arabzadeh, S Ebrahimi, HS Le, CLA Clarke, ..."
     },
     {
-      "title": "What Happens When the Model Eats the Stack? Rethinking the Research Agenda for Data Agents to Withstand the Bitter Lesson",
-      "citation_count": 2,
-      "year": "2026",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:l7t_Zn2s7bgC",
-      "authors": "L Patel, S Jha, N Arabzadeh, C Guestrin, I Stoica, M Zaharia"
-    },
-    {
       "title": "RAG over Thinking Traces Can Improve Reasoning Tasks",
       "citation_count": 2,
       "year": "2026",
@@ -694,18 +694,18 @@
       "authors": "A Saleminezhad, N Arabzadeh, SM Hosseini, S Beheshti, E Bagheri"
     },
     {
+      "title": "Learning Context-aware Term Importance for Query Performance Prediction",
+      "citation_count": 2,
+      "year": "2026",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:abG-DnoFyZgC",
+      "authors": "A Saleminezhad, N Arabzadeh, S Beheshti, E Bagheri"
+    },
+    {
       "title": "Offline Evaluation of Set-Based Text-to-Image Generation",
       "citation_count": 2,
       "year": "2024",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:70eg2SAEIzsC",
       "authors": "N Arabzadeh, F Diaz, J He"
-    },
-    {
-      "title": "A Comparative Reproducibility Study of Jev and Leading Reranking Models",
-      "citation_count": 1,
-      "year": "2026",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&pagesize=100&citation_for_view=R_1o4RIAAAAJ:q3oQSFYPqjQC",
-      "authors": "S Ebrahimi, A Mirrokni, N Arabzadeh, E Bagheri"
     },
     {
       "title": "Early stage sparse retrieval with entity linking",
@@ -744,7 +744,7 @@
     },
     {
       "title": "Iglu 2022: Interactive grounded language understanding in a collaborative environment at neurips 2022",
-      "citation_count": 26,
+      "citation_count": 25,
       "year": "2022",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=R_1o4RIAAAAJ:kNdYIx-mwKoC",
       "authors": "J Kiseleva, A Skrynnik, A Zholus, S Mohanty, N Arabzadeh, MA Côté, ..."
@@ -786,7 +786,7 @@
     },
     {
       "title": "Predicting efficiency/effectiveness trade-offs for dense vs. sparse retrieval strategy selection",
-      "citation_count": 98,
+      "citation_count": 99,
       "year": "2021",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=R_1o4RIAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=R_1o4RIAAAAJ:Se3iqnhoufwC",
       "authors": "N Arabzadeh, X Yan, CLA Clarke"
@@ -898,12 +898,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-04-30T03:38:54.468011+00:00",
-      "total_citations": 1637,
-      "h_index": 24,
-      "i10_index": 51
-    },
     {
       "date": "2026-05-09T03:32:28.111136+00:00",
       "total_citations": 1703,
@@ -3085,6 +3079,12 @@
     {
       "date": "2026-12-27T09:57:54.695218+00:00",
       "total_citations": 2358,
+      "h_index": 27,
+      "i10_index": 60
+    },
+    {
+      "date": "2026-12-28T11:01:23.272595+00:00",
+      "total_citations": 2361,
       "h_index": 27,
       "i10_index": 60
     }
